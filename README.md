@@ -1,5 +1,16 @@
 # Teste - Engenheiro de Prompt
 
+## Entregas
+
+| Fluxo         | Template                                     | Prompts renderizados                                                                                | Conversas simuladas                                                                     |
+| ------------- | -------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Identificação | [Handlebars](identificacao/identificacao.md) | [Pedro](identificacao/identificacao-pedro.txt) · [Mariana](identificacao/identificacao-mariana.txt) | [Documento válido, inválido, desvio e recusa](identificacao/conversas-identificacao.md) |
+| Negociação    | [Handlebars](negociacao/negociacao.md)       | [Pedro](negociacao/negociacao-pedro.txt) · [Mariana](negociacao/negociacao-mariana.txt)             | [Aceite, recusa e contraproposta](negociacao/conversas-negociacao.md)                   |
+
+[Segurança — proteção dos dados e limites das propostas](seguranca/seguranca.md)
+
+---
+
 ## O contexto
 
 A **Mia** é a IA de negociação de dívidas do Banco Nova Era no WhatsApp. O atendimento tem duas etapas:
